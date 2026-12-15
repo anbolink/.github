@@ -1,8 +1,8 @@
-# AnBoLink
+# AnboVPN
 
 **Dedicated Native & ISP Residential IPs · HTTP/SOCKS5 Proxies · Linux Network Gateways · Shared IP Data Plans**
 
-Technical documentation, open-source diagnostics, and configuration workflows for [AnBoLink](https://www.anbolink.com) connectivity modes.
+Technical documentation, open-source diagnostics, and configuration workflows for [AnboVPN](https://www.anbolink.com) connectivity modes.
 
 ## Core Access Modes
 
