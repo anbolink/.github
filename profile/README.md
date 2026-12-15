@@ -1,17 +1,28 @@
 # AnBoLink
 
-Open-source networking diagnostics, HTTP/SOCKS5 proxy utilities, and multi-device connectivity guides.
+**Dedicated Native & ISP Residential IPs · HTTP/SOCKS5 Proxies · Linux Network Gateways · Shared IP Data Plans**
+
+Technical documentation, open-source diagnostics, and configuration workflows for [AnBoLink](https://www.anbolink.com) connectivity modes.
+
+## Core Access Modes
+
+| Access Mode | Summary | Website | Docs |
+|---|---|---|---|
+| **Shared IP Data Plans** | One account across unlimited devices (Windows, macOS, Android, Linux) + Clash / sing-box / Shadowrocket subscription URLs | [Pricing](https://www.anbolink.com/pricing) | [Guide](https://anbolink.github.io/products/shared-data-plans) |
+| **Dedicated Native & ISP Residential IPs** | Single-tenant Dedicated IP, Residential IP, and ISP Residential IP exits with independent data quotas & AI-optimized routes | [Dedicated IP](https://www.anbolink.com/residential-ip) | [Guide](https://anbolink.github.io/products/dedicated-residential-ip) |
+| **HTTP / SOCKS5 Proxy Access** | Direct `host:port:user:pass` credentials and source IP allowlists for fingerprint browsers & scripts without a local VPN app | [Proxy Access](https://www.anbolink.com/proxy-ip) | [Guide](https://anbolink.github.io/products/http-socks5-proxy) |
+| **Linux Network Gateway** | One-command root setup on Debian / Ubuntu (`amd64` / `arm64`) to route an entire LAN or workstation cluster | [Network Gateway](https://www.anbolink.com/gateway) | [Guide](https://anbolink.github.io/products/linux-network-gateway) |
 
 ## Open-Source Projects
 
 | Project | Description | Links |
 |---|---|---|
 | [`proxy-check-cli`](https://github.com/anbolink/proxy-check-cli) | Zero-dependency Node.js CLI to verify HTTP CONNECT and SOCKS5 proxies, measure handshake latency, and inspect exit IP & ASN metadata | [Repository](https://github.com/anbolink/proxy-check-cli) · [Docs](https://anbolink.github.io/cli/getting-started) |
-| [`anbolink.github.io`](https://github.com/anbolink/anbolink.github.io) | Bilingual (English / 简体中文) engineering documentation covering proxy protocol debugging, ASN verification, and Linux network gateway checklists | [English Docs](https://anbolink.github.io/) · [简体中文](https://anbolink.github.io/zh/) |
+| [`anbolink.github.io`](https://github.com/anbolink/anbolink.github.io) | Bilingual (English / 简体中文) technical documentation covering access mode architecture, protocol debugging, ASN verification, and gateway checklists | [English Docs](https://anbolink.github.io/) · [简体中文](https://anbolink.github.io/zh/) |
 
 ## Free Browser-Based Network Tools
 
-Need a quick check without installing a CLI? Use the browser diagnostics on [anbolink.com](https://www.anbolink.com/tools):
+Run quick browser-side checks at [anbolink.com/tools](https://www.anbolink.com/tools):
 
 | Tool | What It Checks | Link |
 |---|---|---|
