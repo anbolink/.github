@@ -20,6 +20,7 @@ Technical documentation, open-source diagnostics, and configuration workflows fo
 | Project | Description | Links |
 |---|---|---|
 | [`proxy-check-cli`](https://github.com/anbolink/proxy-check-cli) | Zero-dependency Node.js CLI to verify HTTP CONNECT and SOCKS5 proxies, measure handshake latency, and inspect exit IP & ASN metadata | [Repository](https://github.com/anbolink/proxy-check-cli) · [中文说明](https://github.com/anbolink/proxy-check-cli/blob/main/README.zh.md) · [Docs](https://anbolink.github.io/cli/getting-started) |
+| [`ipcheck`](https://github.com/anbolink/ipcheck) | Zero-dependency Go library and CLI for exit IP / ASN intelligence, purity scoring, and HTTP/HTTPS/SOCKS5 proxy probing | [Repository](https://github.com/anbolink/ipcheck) · [pkg.go.dev](https://pkg.go.dev/github.com/anbolink/ipcheck) · [Go Report Card](https://goreportcard.com/report/github.com/anbolink/ipcheck) |
 | [`anbolink.github.io`](https://github.com/anbolink/anbolink.github.io) | Bilingual (English / 简体中文) technical documentation covering access mode architecture, protocol debugging, ASN verification, and gateway checklists | [English Docs](https://anbolink.github.io/) · [简体中文](https://anbolink.github.io/zh/) |
 
 ## Free Browser-Based Network Tools
