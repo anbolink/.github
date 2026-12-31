@@ -20,7 +20,7 @@
 | 项目 | 说明 | 链接 |
 |---|---|---|
 | [`proxy-check-cli`](https://github.com/anbolink/proxy-check-cli) | 零依赖 Node.js 命令行工具，用于验证 HTTP CONNECT 与 SOCKS5 代理、测量握手延迟并核查出口 IP 与 ASN 信息 | [仓库](https://github.com/anbolink/proxy-check-cli) · [中文说明](https://github.com/anbolink/proxy-check-cli/blob/main/README.zh.md) · [文档](https://anbolink.github.io/zh/cli/getting-started) |
-| [`ipcheck`](https://github.com/anbolink/ipcheck) | 零依赖 Go 开源库与命令行工具，用于检测出口 IP / ASN 属性、纯净度评分及 HTTP/HTTPS/SOCKS5 代理连通性 | [仓库](https://github.com/anbolink/ipcheck) · [pkg.go.dev](https://pkg.go.dev/github.com/anbolink/ipcheck) · [Go Report Card](https://goreportcard.com/report/github.com/anbolink/ipcheck) |
+| [`ipcheck`](https://github.com/anbolink/ipcheck) | 高并发、零依赖 Go 开源库与单文件 CLI，支持代理池批量筛查、出口 IP / ASN 检测、四段握手延迟、rDNS 反查与 AI 平台可达性探测 | [仓库](https://github.com/anbolink/ipcheck) · [中文说明](https://github.com/anbolink/ipcheck/blob/main/README.zh-CN.md) · [pkg.go.dev](https://pkg.go.dev/github.com/anbolink/ipcheck) · [Releases](https://github.com/anbolink/ipcheck/releases) |
 | [`anbolink.github.io`](https://github.com/anbolink/anbolink.github.io) | 中英双语技术文档，覆盖接入架构选型、协议排错、ASN 核验与透明网关检查清单 | [简体中文](https://anbolink.github.io/zh/) · [English Docs](https://anbolink.github.io/) |
 
 ## 免费浏览器在线网络工具
